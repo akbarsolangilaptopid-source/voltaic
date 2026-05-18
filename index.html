@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOLTAIC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <h1>VOLTAIC</h1>
+        </div>
+
+        <div class="links">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Smart living</a></li>
+                <li><a href="#">Devices</a></li>
+                <li><a href="#">Support</a></li>
+            </ul>
+        </div>
+
+        <div class="right-sde">
+
+            <img src="#" alt="">
+            <button>Get Started</button>
+        </div>
+    </nav>
+    <!-- End navbar -->
+
+    <!-- hero section -->
+    <div class="hero-section">
+
+        <div class="left">
+            <h1>The Future of Living is Smart.</h1>
+            <p>Control your lights, security, and more with our intuitive smart home system.</p>
+
+            <button>Explore Device </button>
+            <button class="WD">Watch Demo</button>
+        </div>
+
+        <div class="right">
+            <img src="/Screenshot 2026-05-17 180942.png" alt="">
+        </div>
+    </div>
+    <!-- end hero section -->
+
+    <!-- small section -->
+    <div class="s-category">
+        <p class="s-c">Smart Categories</p>
+
+        <div class="items4">
+
+            <div class="item">
+                <img src="/Screenshot 2026-05-17 184141.png" alt="">
+                <h3>Smart Lighting</h3>
+                <p>Smart lighting effect on hover</p>
+            </div>
+
+            <div class="item">
+                <img src="/Screenshot 2026-05-17 184147.png" alt="">
+                <h3>Home Security</h3>
+                <p>Home security effect on hover</p>
+            </div>
+
+            <div class="item">
+                <img src="/Screenshot 2026-05-17 184158.png" alt="">
+                <h3>Climate Control</h3>
+                <p>Climate control effect on hover</p>
+            </div>
+
+            <div class="item">
+                <img src="/Screenshot 2026-05-17 184205.png" alt="">
+                <h3>Energy savers</h3>
+                <p>Energy savings effect on hover</p>
+            </div>
+
+
+        </div>
+    </div>
+    <!-- end small section -->
+
+
+<!-- filter items -->
+
+<div class="filter-buttons" style="text-align: center; margin: 20px 0;">
+    <button onclick="filterProducts('All')">All</button>
+    <button onclick="filterProducts('electronics')">Electronics</button>
+    <button onclick="filterProducts('jewelery')">Jewelry</button>
+    <button onclick="filterProducts('men\'s clothing')">Men's Clothing</button>
+</div>
+
+
+<div id="products"></div>
+
+
+
+
+    <!-- products items showing -->
+
+    <div id="products">
+    </div>
+
+    <div id="pagination" class="pagination-container"></div>
+
+    <!-- Form section -->
+      <div class="container">
+
+        <h1>Get a Free Smart Quote</h1>
+
+        <div class="top-inputs">
+
+            <!-- NAME -->
+
+            <div class="input-box">
+
+                <label>Name</label>
+
+                <input type="text" placeholder="Name">
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="input-box">
+
+                <label>Email</label>
+
+                <input 
+                type="email"
+                placeholder="Email"
+                class="error-input">
+
+                <p class="error-text">
+                    Validation error or poor email.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- SELECT -->
+
+        <div class="input-box">
+
+            <label>Home Size</label>
+
+            <select>
+
+                <option>Apartment, Villa, Office</option>
+                <option>Apartment</option>
+                <option>Villa</option>
+                <option>Office</option>
+
+            </select>
+
+        </div>
+
+        <!-- MESSAGE -->
+
+        <div class="message-box">
+
+            <label>Message</label>
+
+            <textarea placeholder="Message"></textarea>
+
+        </div>
+
+        <!-- BUTTON -->
+
+        <button>
+            Send Quote Request
+        </button>
+
+    </div>
+
+    <!-- Footer -->
+
+    
+    <!-- FONT AWESOME -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <!-- LEFT -->
+
+            <div class="footer-box">
+
+                <h1>VOLTAIC</h1>
+
+                <h3>Social Links</h3>
+
+                <div class="social-icons">
+
+                    <i class="fa-brands fa-facebook"></i>
+
+                    <i class="fa-brands fa-linkedin"></i>
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                    <i class="fa-brands fa-youtube"></i>
+
+                </div>
+
+            </div>
+
+            <!-- CENTER -->
+
+            <div class="footer-box">
+
+                <h2>Quick Links</h2>
+
+                <ul>
+
+                    <li>Policy</li>
+                    <li>Terms</li>
+                    <li>API</li>
+
+                </ul>
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="footer-box">
+
+                <h2>Location</h2>
+
+                <p><b>Address:</b></p>
+
+                <p>Karachi, Perect, Karachi</p>
+
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Voltaic Smart. Powering Next-Gen Homes.
+            </p>
+
+        </div>
+
+    </footer>
+    
+
+<script src="app.js"></script>
+</body>
+</html>
